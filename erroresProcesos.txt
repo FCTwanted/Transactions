@@ -1,0 +1,14 @@
+[ERROR] Fraude detectado en la transaccion ID: 1. Monto: 59001.5345EUR
+[ERROR] Fraude detectado en la transaccion ID: 2. Monto: 51829.6779EUR
+[ERROR] Fraude detectado en la transaccion ID: 4. Monto: 88943.65EUR
+[ERROR] Fraude detectado en la transaccion ID: 6. Monto: 63099.81EUR
+[ERROR] Fraude detectado en la transaccion ID: 7. Monto: 71829.53EUR
+[ERROR] Fraude detectado en la transaccion ID: 9. Monto: 67212.73EUR
+[ERROR] Fraude detectado en la transaccion ID: 10. Monto: 111807.54EUR
+[ERROR] Fraude detectado en la transaccion ID: 11. Monto: 83430.37169999999EUR
+[ERROR] Fraude detectado en la transaccion ID: 12. Monto: 92353.53EUR
+[ERROR] Fraude detectado en la transaccion ID: 13. Monto: 81996.9696EUR
+[ERROR] Fraude detectado en la transaccion ID: 15. Monto: 76176.83EUR
+[ERROR] Fraude detectado en la transaccion ID: 16. Monto: 89881.1EUR
+[ERROR] Fraude detectado en la transaccion ID: 17. Monto: 85292.6958EUR
+[ERROR] Fraude detectado en la transaccion ID: 20. Monto: 63187.16EUR
